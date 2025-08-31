@@ -1,0 +1,11 @@
+{
+  "name": "nfl-sheetbot-daemon",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node src/admin_runner.js"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "2.45.0"
+  }
+}
